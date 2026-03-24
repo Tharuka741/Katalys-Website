@@ -1,0 +1,159 @@
+/* =============================================
+   Katalys Brand Overrides
+   Primary: #152b45 | Secondary: #3d4042
+   ============================================= */
+
+body.katalys .main-color,
+body.katalys .play-text,
+body.katalys .butn.bg-main-color,
+body.katalys a.butn-arrow-circle .icon {
+    color: #152b45 !important;
+}
+
+body.katalys .bg-main-color,
+body.katalys .sm-title-dot:before {
+    background-color: #152b45 !important;
+}
+
+body.katalys .main-color.bg-main-color {
+    background: #152b45 !important;
+}
+
+body.katalys h1, body.katalys h2, body.katalys h3,
+body.katalys h4, body.katalys h5, body.katalys h6 {
+    color: #152b45;
+}
+
+body.katalys p, body.katalys .opacity-7 {
+    color: #3d4042;
+}
+
+body.katalys .butn.border-radius-5px:hover,
+body.katalys .butn-call:hover {
+    background: #152b45;
+    border-color: #152b45;
+}
+
+body.katalys .navbar.nav-scroll .navbar-nav .nav-link,
+body.katalys .navbar .logo img {
+    /* Logo/nav contrast - dark nav uses light text */
+}
+
+/* Hero accent */
+body.katalys .hero-style1 .play-text {
+    color: #152b45 !important;
+}
+
+/* Keep hero "Katalys" wordmark on one line */
+body.katalys .hero-style1 .lg-text h1 {
+    white-space: nowrap;
+    font-size: clamp(64px, 10vw, 150px);
+    letter-spacing: -0.25rem;
+}
+
+/* Prevent the wordmark from overlapping the right-side hero visuals */
+body.katalys .hero-style1 .lg-text {
+    overflow: hidden;
+}
+
+/* Reduce the gap above the wordmark row */
+body.katalys .hero-style1 .row.align-items-end.mt-80px {
+    margin-top: 10px !important;
+    align-items: center !important;
+}
+
+/* Improve readability on hero "pills" captions */
+body.katalys .hero-style1 .wrapper-imgs .fit-img .info,
+body.katalys .hero-style1 .cards-wrapper .fit-img .info {
+    color: #fff !important;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+
+body.katalys .hero-style1 .wrapper-imgs .fit-img .info h6,
+body.katalys .hero-style1 .wrapper-imgs .fit-img .info span,
+body.katalys .hero-style1 .cards-wrapper .fit-img .info h6,
+body.katalys .hero-style1 .cards-wrapper .fit-img .info span {
+    color: #fff !important;
+}
+
+/* Make intro headline white for contrast */
+body.katalys .intro-style3,
+body.katalys .intro-style3 h1,
+body.katalys .intro-style3 h2,
+body.katalys .intro-style3 h3,
+body.katalys .intro-style3 h4,
+body.katalys .intro-style3 h5,
+body.katalys .intro-style3 h6,
+body.katalys .intro-style3 p,
+body.katalys .intro-style3 .play-text {
+    color: #fff !important;
+}
+
+/* Footer link styling */
+body.katalys .footer-links a {
+    color: #152b45;
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+body.katalys .footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Testimonial logos */
+body.katalys .testim-style1 .testimonial-logo-frame {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 32px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #ffffff 0%, #f4f6f8 100%);
+    border: 1px solid rgba(21, 43, 69, 0.08);
+    box-shadow: 0 24px 60px rgba(21, 43, 69, 0.1);
+}
+
+body.katalys .testim-style1 .testimonial-logo-frame--thumb {
+    padding: 24px;
+    justify-content: center;
+    box-shadow: none;
+}
+
+body.katalys .testim-style1 .testimonial-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+body.katalys .testim-style1 .testimonial-quote {
+    color: #152b45;
+    line-height: 1.45;
+}
+
+body.katalys .testim-style1 .testimonial-meta {
+    display: block;
+}
+
+body.katalys .testim-style1 .testimonial-meta h6 {
+    margin: 0 0 8px;
+    color: #152b45;
+    letter-spacing: 0.08em;
+}
+
+body.katalys .testim-style1 .testimonial-meta p {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+@media (max-width: 767px) {
+    body.katalys .testim-style1 .testimonial-logo-frame {
+        padding: 24px;
+    }
+
+    body.katalys .testim-style1 .testimonial-quote {
+        font-size: 22px !important;
+    }
+}
