@@ -261,7 +261,7 @@ $(function () {
             768: {
                 slidesPerView: 2,
             },
-            1024: {
+            1200: {
                 slidesPerView: 3,
             },
         },
@@ -317,7 +317,7 @@ $(function () {
         // },
         allowTouchMove: true,
         breakpoints: {
-            992: {
+            1200: {
                 allowTouchMove: false,
             },
         },
