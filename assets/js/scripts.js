@@ -315,7 +315,12 @@ $(function () {
         // thumbs: {
         //     swiper: portfolioThumbSlider
         // },
-        allowTouchMove: false,
+        allowTouchMove: true,
+        breakpoints: {
+            992: {
+                allowTouchMove: false,
+            },
+        },
         a11y: false,
     });
 

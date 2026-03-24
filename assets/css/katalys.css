@@ -148,12 +148,73 @@ body.katalys .testim-style1 .testimonial-meta p {
     letter-spacing: 0.05em;
 }
 
+@media (max-width: 991px) {
+    body.katalys .testim-style1 .sec-head-crev .text-indent {
+        text-indent: 0;
+    }
+
+    body.katalys .testim-style1 .testimonial-logo-frame.h-400px {
+        height: 300px !important;
+    }
+}
+
 @media (max-width: 767px) {
+    body.katalys .testim-style1 {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    body.katalys .testim-style1 .sec-head-crev.mb-80px {
+        margin-bottom: 40px !important;
+    }
+
+    body.katalys .testim-style1 .sec-head-crev .fs-75 {
+        font-size: 34px !important;
+        line-height: 1.08;
+    }
+
+    body.katalys .testim-style1 .main-slider {
+        overflow: visible;
+    }
+
+    body.katalys .testim-style1 .main-slider .swiper-pagination {
+        position: static;
+        margin-top: 20px;
+        width: 100%;
+        text-align: left;
+        font-size: 16px;
+    }
+
     body.katalys .testim-style1 .testimonial-logo-frame {
         padding: 24px;
     }
 
+    body.katalys .testim-style1 .testimonial-logo-frame.h-400px {
+        height: 220px !important;
+    }
+
+    body.katalys .testim-style1 .w-90px {
+        width: 56px !important;
+    }
+
     body.katalys .testim-style1 .testimonial-quote {
-        font-size: 22px !important;
+        margin-top: 18px;
+        font-size: clamp(18px, 5vw, 21px) !important;
+        line-height: 1.6;
+    }
+
+    body.katalys .testim-style1 .testimonial-meta {
+        margin-top: 20px !important;
+    }
+
+    body.katalys .testim-style1 .testimonial-meta h6 {
+        margin-bottom: 6px;
+        font-size: 16px !important;
+    }
+
+    body.katalys .testim-style1 .testimonial-meta p {
+        font-size: 12px;
+        line-height: 1.5;
+        letter-spacing: 0.03em;
     }
 }
