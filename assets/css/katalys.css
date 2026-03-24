@@ -149,6 +149,72 @@ body.katalys .testim-style1 .testimonial-meta p {
 }
 
 @media (max-width: 991px) {
+    body.katalys .hero-style1 {
+        padding: 150px 0 70px;
+    }
+
+    body.katalys .hero-style1 .caption h1 {
+        font-size: clamp(46px, 8vw, 68px) !important;
+        line-height: 1.04;
+    }
+
+    body.katalys .hero-style1 .text {
+        margin-top: 20px;
+        max-width: 560px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img {
+        height: 300px;
+    }
+
+    body.katalys .serv-style1 .item .title .pr-30px {
+        padding-right: 0 !important;
+    }
+
+    body.katalys .serv-style1 .item .col-lg-3.offset-lg-1 {
+        margin-top: 24px;
+    }
+
+    body.katalys .portfolio-crev .item,
+    body.katalys .portfolio-crev .item.active {
+        height: 360px;
+        min-height: 360px;
+    }
+
+    body.katalys .portfolio-crev .item .bg-img .cont,
+    body.katalys .portfolio-crev .item .bg-img .cont h5,
+    body.katalys .portfolio-crev .item .bg-img .cont span {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    body.katalys .intro-style3.border-radius-30px {
+        border-radius: 22px !important;
+    }
+
+    body.katalys .intro-style3 .container.mt-80px {
+        margin-top: 0 !important;
+        padding: 56px 10px;
+    }
+
+    body.katalys .process .item h6 {
+        margin-bottom: 32px !important;
+        font-size: 22px;
+    }
+
+    body.katalys .blog-style1 .item .fit-img.h-350px {
+        height: 280px !important;
+    }
+
+    body.katalys .contact .row.align-items-center {
+        row-gap: 40px;
+    }
+
+    body.katalys footer .call-action-style2 .butn-call {
+        opacity: 1;
+    }
+
     body.katalys .testim-style1 .sec-head-crev .text-indent {
         text-indent: 0;
     }
@@ -159,6 +225,147 @@ body.katalys .testim-style1 .testimonial-meta p {
 }
 
 @media (max-width: 767px) {
+    body.katalys .hero-style1 {
+        padding: 128px 0 44px !important;
+    }
+
+    body.katalys .hero-style1 .caption {
+        margin-bottom: 18px;
+    }
+
+    body.katalys .hero-style1 .caption h1 {
+        font-size: 42px !important;
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+    }
+
+    body.katalys .hero-style1 .text {
+        display: block !important;
+        margin-top: 0;
+    }
+
+    body.katalys .hero-style1 .text p {
+        font-size: 16px;
+        line-height: 1.65;
+        margin-bottom: 0;
+    }
+
+    body.katalys .hero-style1 .row.align-items-end.mt-80px {
+        margin-top: 30px !important;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper {
+        margin-top: 24px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .row {
+        row-gap: 14px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .col-md-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .item,
+    body.katalys .hero-style1 .cards-wrapper .item.md-mb30,
+    body.katalys .hero-style1 .cards-wrapper .item.sm-mb30 {
+        margin-bottom: 0 !important;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img {
+        height: 180px;
+        border-radius: 24px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img .info {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        width: calc(100% - 16px);
+        padding: 12px 14px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img .info h6 {
+        font-size: 15px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img .info span {
+        font-size: 11px !important;
+        letter-spacing: 0.05em;
+    }
+
+    body.katalys .serv-style1 {
+        padding-top: 88px;
+        padding-bottom: 88px;
+    }
+
+    body.katalys .serv-style1 .sec-head.mb-80px {
+        margin-bottom: 40px !important;
+    }
+
+    body.katalys .serv-style1 .item {
+        padding-bottom: 36px;
+        margin-bottom: 36px !important;
+    }
+
+    body.katalys .serv-style1 .item:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    body.katalys .serv-style1 .item .img {
+        height: 220px;
+        clip-path: none;
+        border-radius: 18px;
+    }
+
+    body.katalys .serv-style1 .item ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    body.katalys .serv-style1 .item ul li {
+        margin: 0 !important;
+        padding: 10px 14px;
+        border: 1px solid rgba(21, 43, 69, 0.12);
+        border-radius: 999px;
+        background: #f7f9fb;
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    body.katalys .portfolio-crev {
+        padding-top: 88px;
+        padding-bottom: 88px;
+    }
+
+    body.katalys .portfolio-crev .sec-head-stand.mb-80px {
+        margin-bottom: 35px !important;
+    }
+
+    body.katalys .portfolio-crev .item,
+    body.katalys .portfolio-crev .item.active {
+        height: 280px;
+        min-height: 280px;
+        margin-bottom: 12px;
+    }
+
+    body.katalys .portfolio-crev .item .bg-img .cont {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        padding: 14px;
+    }
+
+    body.katalys .portfolio-crev .item .bg-img .cont h5 {
+        font-size: 20px;
+        margin-bottom: 6px;
+    }
+
     body.katalys .testim-style1 {
         padding-top: 90px;
         padding-bottom: 90px;
@@ -216,5 +423,151 @@ body.katalys .testim-style1 .testimonial-meta p {
         font-size: 12px;
         line-height: 1.5;
         letter-spacing: 0.03em;
+    }
+
+    body.katalys .intro-style3.border-radius-30px {
+        border-radius: 18px !important;
+    }
+
+    body.katalys .intro-style3 .container.mt-80px {
+        padding: 42px 8px 46px;
+    }
+
+    body.katalys .intro-style3 svg {
+        width: 62px;
+        height: 62px;
+    }
+
+    body.katalys .intro-style3 .fs-60 {
+        font-size: 30px !important;
+        line-height: 1.16;
+    }
+
+    body.katalys .process {
+        padding-top: 88px;
+        padding-bottom: 88px;
+    }
+
+    body.katalys .process .sec-head-modern.mb-80px {
+        margin-bottom: 40px !important;
+    }
+
+    body.katalys .process .sec-head-modern h2 {
+        font-size: 28px;
+        line-height: 1.25;
+    }
+
+    body.katalys .process .item {
+        padding: 24px 20px;
+    }
+
+    body.katalys .process .item h6 {
+        font-size: 20px;
+        margin-bottom: 24px !important;
+    }
+
+    body.katalys .process .item .w-100px {
+        width: 72px !important;
+        display: block;
+    }
+
+    body.katalys .blog-style1 {
+        padding-bottom: 88px;
+    }
+
+    body.katalys .blog-style1 .row.mb-80px {
+        margin-bottom: 32px !important;
+    }
+
+    body.katalys .blog-style1 .fs-60 {
+        font-size: 32px !important;
+    }
+
+    body.katalys .blog-style1 .fit-img.h-350px {
+        height: 240px !important;
+    }
+
+    body.katalys .blog-style1 .item .text {
+        padding-top: 18px;
+    }
+
+    body.katalys .blog-style1 .item .info {
+        display: block !important;
+    }
+
+    body.katalys .blog-style1 .item .info .mr-30px {
+        margin-right: 0 !important;
+        margin-bottom: 8px;
+    }
+
+    body.katalys .contact.box-dark-gr {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    body.katalys .contact .info-box h4 {
+        font-size: 28px;
+        line-height: 1.2;
+    }
+
+    body.katalys .contact .morinfo {
+        margin-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+
+    body.katalys .contact .form-group.mb-30px {
+        margin-bottom: 18px !important;
+    }
+
+    body.katalys .contact .form2 input,
+    body.katalys .contact .form2 textarea {
+        font-size: 16px;
+    }
+
+    body.katalys .contact .butn-full {
+        width: 100%;
+        display: inline-flex;
+        justify-content: center;
+    }
+
+    body.katalys footer {
+        padding-top: 60px !important;
+        padding-bottom: 35px !important;
+    }
+
+    body.katalys footer .call-action-style2 .lg-text h2 {
+        width: auto;
+        font-size: 24vw;
+    }
+
+    body.katalys footer .call-action-style2 .butn-call {
+        width: 84px;
+        height: 84px;
+        line-height: 84px;
+        top: -42px;
+        opacity: 1;
+    }
+
+    body.katalys footer .call-action-style2 .butn-call img {
+        width: 24px !important;
+    }
+
+    body.katalys footer .container.mt-80px {
+        margin-top: 56px !important;
+    }
+
+    body.katalys footer .social-icon-circle {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    body.katalys footer .social-icon-circle a {
+        margin: 0;
+    }
+
+    body.katalys footer .row.mt-60px {
+        margin-top: 30px !important;
     }
 }
