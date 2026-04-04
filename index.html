@@ -6,7 +6,7 @@
     <!-- Metas -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="keywords" content="Katalys, business transformation, consultancy, Colombo, Sri Lanka, strategy, operations, marketing">
     <meta name="description" content="Katalys is a business transformation consultancy helping organizations modernize operations, sharpen strategy, and build execution momentum—turning insight into impact.">
     <meta name="author" content="Katalys">
@@ -914,39 +914,41 @@
 
 
     <script>
-        gsap.fromTo(".hero-style1 .wrapper-imgs .fit-img", 
-            {
-                y: 0,
-                x: "0%",
-                width: "80"
-            },
-            {
-                y: 500,
-                x: "-900",
-                width: "320px",
-                height: "450px",
-                borderRadius: 15,
-                stagger: 0.1,
-                scrollTrigger: {
-                    trigger: ".section-target",
-                    start: "top bottom",
-                    end: "bottom 80%",
-                    scrub: 1,
-                    onEnter: () => {
-                        gsap.to(".hero-style1 .wrapper-imgs .fit-img .info", {
-                            opacity: 1,
-                            duration: 1
-                        });
-                    },
-                    onLeaveBack: () => {
-                        gsap.to(".hero-style1 .wrapper-imgs .fit-img .info", {
-                            opacity: 0,
-                            duration: 1
-                        });
+        if (window.matchMedia("(min-width: 1200px)").matches) {
+            gsap.fromTo(".hero-style1 .wrapper-imgs .fit-img",
+                {
+                    y: 0,
+                    x: "0%",
+                    width: "80"
+                },
+                {
+                    y: 500,
+                    x: "-900",
+                    width: "320px",
+                    height: "450px",
+                    borderRadius: 15,
+                    stagger: 0.1,
+                    scrollTrigger: {
+                        trigger: ".section-target",
+                        start: "top bottom",
+                        end: "bottom 80%",
+                        scrub: 1,
+                        onEnter: () => {
+                            gsap.to(".hero-style1 .wrapper-imgs .fit-img .info", {
+                                opacity: 1,
+                                duration: 1
+                            });
+                        },
+                        onLeaveBack: () => {
+                            gsap.to(".hero-style1 .wrapper-imgs .fit-img .info", {
+                                opacity: 0,
+                                duration: 1
+                            });
+                        }
                     }
                 }
-            }
-        );
+            );
+        }
     </script>
 
 

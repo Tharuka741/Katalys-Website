@@ -3,13 +3,24 @@ $(function () {
 
   gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const useSmoother = !prefersReducedMotion && window.matchMedia("(min-width: 1200px)").matches;
+
   ScrollTrigger.normalizeScroll(false);
 
-  // create the smooth scroller FIRST!
-  let smoother = ScrollSmoother.create({
-    smooth: 2,
-    effects: true,
-  });
+  let smoother = null;
+
+  if (useSmoother) {
+    smoother = ScrollSmoother.create({
+      smooth: 2,
+      effects: true,
+    });
+  }
+
+  function getNavbarOffset() {
+    const navbar = document.querySelector(".navbar");
+    return navbar ? navbar.offsetHeight + 16 : 96;
+  }
 
   // Handle anchor links with ScrollSmoother
   $('a[href^="#"]').on('click', function(e) {
@@ -29,8 +40,14 @@ $(function () {
       // Close mobile menu if open
       $('.navbar .navbar-collapse').removeClass('show');
       
-      // Scroll to target using ScrollSmoother
-      smoother.scrollTo(targetElement[0], true, "top 80px");
+      if (smoother) {
+        smoother.scrollTo(targetElement[0], true, "top " + getNavbarOffset() + "px");
+      } else {
+        window.scrollTo({
+          top: Math.max(targetElement.offset().top - getNavbarOffset(), 0),
+          behavior: prefersReducedMotion ? "auto" : "smooth"
+        });
+      }
       
       return false;
     }

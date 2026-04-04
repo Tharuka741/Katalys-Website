@@ -100,6 +100,14 @@ body.katalys .footer-links a:hover {
     text-decoration: underline;
 }
 
+body.katalys .contact .info-box:after {
+    background-image:
+        radial-gradient(circle at top left, rgba(21, 43, 69, 0.12), transparent 52%),
+        radial-gradient(circle at bottom right, rgba(21, 43, 69, 0.08), transparent 46%);
+    background-size: cover;
+    opacity: 1;
+}
+
 /* Testimonial logos */
 body.katalys .testim-style1 .testimonial-logo-frame {
     position: relative;
@@ -766,5 +774,323 @@ body.katalys .testim-style1 .testimonial-meta p {
 
     body.katalys .blog-style1 .fit-img.h-350px {
         height: 260px !important;
+    }
+}
+
+body.katalys,
+body.katalys #smooth-wrapper,
+body.katalys #smooth-content {
+    overflow-x: clip;
+}
+
+@media (max-width: 1199px) {
+    body.katalys .container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    body.katalys .navbar .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    body.katalys .navbar.blur {
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+    }
+
+    body.katalys .navbar .logo {
+        margin-left: 0;
+        max-width: 92px !important;
+    }
+
+    body.katalys .navbar .navbar-toggler {
+        margin-right: 0;
+        min-width: 44px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 12px;
+    }
+
+    body.katalys .navbar .navbar-collapse {
+        margin-top: 14px;
+        padding: 8px 0;
+        background: rgba(21, 43, 69, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    body.katalys .navbar .navbar-nav .nav-link {
+        padding: 14px 20px 12px;
+        font-size: 15px;
+    }
+
+    body.katalys .serv-style1,
+    body.katalys .portfolio-crev,
+    body.katalys .testim-style1,
+    body.katalys .process,
+    body.katalys .contact.box-dark-gr {
+        padding-top: 96px;
+        padding-bottom: 96px;
+    }
+
+    body.katalys .serv-style1 .sec-head.mb-80px,
+    body.katalys .portfolio-crev .sec-head-stand.mb-80px,
+    body.katalys .testim-style1 .sec-head-crev.mb-80px,
+    body.katalys .process .sec-head-modern.mb-80px,
+    body.katalys .blog-style1 .row.mb-80px {
+        margin-bottom: 48px !important;
+    }
+
+    body.katalys .portfolio-crev .work-boxs {
+        display: block !important;
+    }
+
+    body.katalys .portfolio-crev .item,
+    body.katalys .portfolio-crev .item.active {
+        width: 100%;
+        height: clamp(320px, 52vw, 460px);
+        min-height: clamp(320px, 52vw, 460px);
+        margin: 0 0 16px !important;
+    }
+
+    body.katalys .portfolio-crev .item:last-child,
+    body.katalys .portfolio-crev .item.active:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    body.katalys .portfolio-crev .item .bg-img .cont,
+    body.katalys .portfolio-crev .item .bg-img .cont h5,
+    body.katalys .portfolio-crev .item .bg-img .cont span,
+    body.katalys .portfolio-crev .item.active .bg-img .cont,
+    body.katalys .portfolio-crev .item.active .bg-img .cont h5,
+    body.katalys .portfolio-crev .item.active .bg-img .cont span {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    body.katalys .contact .row.align-items-center {
+        row-gap: 36px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+    body.katalys .hero-style1 .wrapper-imgs {
+        display: none !important;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper {
+        margin-top: 36px;
+        height: auto;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .row {
+        display: flex !important;
+        row-gap: 18px;
+        margin-left: -10px;
+        margin-right: -10px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .col-lg-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img {
+        height: 250px;
+        border-radius: 24px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img .info {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        width: calc(100% - 20px);
+        padding: 14px 16px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img .info h6 {
+        font-size: 16px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img .info span {
+        font-size: 11px !important;
+    }
+
+    body.katalys .serv-style1 .item .row {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        column-gap: 24px;
+        row-gap: 22px;
+        align-items: center;
+    }
+
+    body.katalys .serv-style1 .item .row > div:last-child {
+        grid-column: 1 / -1;
+        margin-top: 0;
+    }
+
+    body.katalys .serv-style1 .item .img {
+        height: 280px;
+    }
+
+    body.katalys .process .row.sm-marg {
+        row-gap: 24px;
+    }
+
+    body.katalys .process .col-lg-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    body.katalys .contact .col-lg-4,
+    body.katalys .contact .col-lg-7.offset-lg-1 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    body.katalys .blog-style1 .item .text h6 {
+        font-size: 22px;
+        line-height: 1.4;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    body.katalys .hero-style1 .cards-wrapper .col-md-6 {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img {
+        border-radius: 24px;
+    }
+
+    body.katalys .testim-style1 .main-slider .swiper-pagination {
+        position: static;
+        margin-top: 24px;
+        width: 100%;
+        text-align: left;
+    }
+
+    body.katalys .process .row.sm-marg {
+        row-gap: 24px;
+    }
+
+    body.katalys footer .item {
+        height: 100%;
+    }
+}
+
+@media (max-width: 767px) {
+    body.katalys .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    body.katalys .serv-style1,
+    body.katalys .portfolio-crev,
+    body.katalys .testim-style1,
+    body.katalys .process {
+        padding-top: 88px;
+        padding-bottom: 88px;
+    }
+
+    body.katalys .contact.box-dark-gr {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    body.katalys .serv-style1 .sec-head.mb-80px,
+    body.katalys .portfolio-crev .sec-head-stand.mb-80px,
+    body.katalys .testim-style1 .sec-head-crev.mb-80px,
+    body.katalys .process .sec-head-modern.mb-80px,
+    body.katalys .blog-style1 .row.mb-80px {
+        margin-bottom: 40px !important;
+    }
+
+    body.katalys .navbar .container {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    body.katalys .navbar .navbar-collapse {
+        margin-top: 12px;
+        border-radius: 16px;
+    }
+
+    body.katalys .navbar .navbar-nav .nav-link {
+        padding: 13px 16px;
+    }
+
+    body.katalys .blog-style1 .item .date,
+    body.katalys .blog-style1 .item .icon {
+        width: 72px;
+        height: 72px;
+        padding: 10px;
+        right: -2px;
+        bottom: -2px;
+    }
+
+    body.katalys .blog-style1 .item .date div,
+    body.katalys .blog-style1 .item .icon span {
+        width: 52px;
+        height: 52px;
+        line-height: 52px;
+    }
+
+    body.katalys .blog-style1 .item .icon:before,
+    body.katalys .blog-style1 .item .icon:after {
+        display: none;
+    }
+
+    body.katalys .blog-style1 .item .text h6 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    body.katalys footer .mt-80px {
+        text-align: left;
+    }
+
+    body.katalys footer .item {
+        margin-bottom: 28px;
+    }
+
+    body.katalys footer .social-icon-circle {
+        justify-content: flex-start;
+    }
+
+    body.katalys footer .row.mt-60px {
+        row-gap: 8px;
+    }
+}
+
+@media (max-width: 575px) {
+    body.katalys .hero-style1 .cards-wrapper .col-md-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    body.katalys .hero-style1 .cards-wrapper .fit-img {
+        height: 220px;
+    }
+
+    body.katalys .portfolio-crev .item,
+    body.katalys .portfolio-crev .item.active {
+        height: 280px;
+        min-height: 280px;
+    }
+
+    body.katalys .contact .form2 input,
+    body.katalys .contact .form2 textarea {
+        padding: 16px 18px;
     }
 }
