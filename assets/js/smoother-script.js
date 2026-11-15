@@ -53,4 +53,30 @@ $(function () {
     }
   });
 
+  // Scroll to the section in the URL hash when arriving from another page
+  $(window).on('load', function() {
+    const hash = window.location.hash;
+
+    if (!hash || hash === '#0') {
+      return;
+    }
+
+    const targetElement = document.getElementById(hash.slice(1));
+
+    if (!targetElement) {
+      return;
+    }
+
+    setTimeout(function() {
+      if (smoother) {
+        smoother.scrollTo(targetElement, false, "top " + getNavbarOffset() + "px");
+      } else {
+        window.scrollTo({
+          top: Math.max($(targetElement).offset().top - getNavbarOffset(), 0),
+          behavior: "auto"
+        });
+      }
+    }, 100);
+  });
+
 });
