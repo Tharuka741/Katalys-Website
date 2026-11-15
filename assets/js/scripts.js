@@ -893,21 +893,35 @@ $(window).on("load", function () {
 
     $('#contact-form').on('submit', function (e) {
         if (!e.isDefaultPrevented()) {
-            var url = "contact.php";
+            var url = "/api/contact";
+            var form = $(this);
+            var button = form.find('button[type="submit"]');
+            var fallbackError = 'Sorry, your message could not be sent right now. Please try again later or email us at info@katalysag.com.';
+
+            function showMessage(type, text) {
+                var alertBox = '<div class="alert alert-' + type + ' alert-dismissable"><button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>' + $('<div>').text(text).html() + '</div>';
+                form.find('.messages').html(alertBox);
+            }
+
+            button.prop('disabled', true).find('.text').text('Sending...');
 
             $.ajax({
                 type: "POST",
                 url: url,
-                data: $(this).serialize(),
+                data: form.serialize(),
+                dataType: "json",
                 success: function (data) {
-                    var messageAlert = 'alert-' + data.type;
-                    var messageText = data.message;
-
-                    var alertBox = '<div class="alert ' + messageAlert + ' alert-dismissable"><button type="button" class="close" data-dismiss="alert" aria-hidden="true">&times;</button>' + messageText + '</div>';
-                    if (messageAlert && messageText) {
-                        $('#contact-form').find('.messages').html(alertBox);
-                        $('#contact-form')[0].reset();
+                    showMessage(data.type || 'success', data.message);
+                    if (data.type === 'success') {
+                        form[0].reset();
                     }
+                },
+                error: function (xhr) {
+                    var data = xhr.responseJSON || {};
+                    showMessage('danger', data.message || fallbackError);
+                },
+                complete: function () {
+                    button.prop('disabled', false).find('.text').text('Talk to us');
                 }
             });
             return false;

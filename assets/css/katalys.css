@@ -1436,3 +1436,12 @@ body.katalys .contact .form-consent a {
         padding: 24px 20px;
     }
 }
+
+/* Contact form spam trap: hidden from people, visible to bots */
+body.katalys .contact .form-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
